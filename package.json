@@ -1,0 +1,7 @@
+{
+  "name": "konseconlab",
+  "private": true,
+  "scripts": {
+    "build": "node build-nature-assets.mjs"
+  }
+}
